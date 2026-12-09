@@ -1,0 +1,6 @@
+Day 4 - Git and GitHub
+
+Today I learned:
+1. Git is a version control system.
+2. GitHub hosts Git repositories online.
+3. Git tracks changes using commits.
