@@ -6,3 +6,4 @@ Today I learned:
 3. Git tracks changes using commits.
 4. Git diff helps us compare file changes.
 This is my feature branch practical.
+This line is from main branch.
