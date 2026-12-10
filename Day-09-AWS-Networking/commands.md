@@ -26,4 +26,4 @@ Practised basic Linux networking commands
 to understand IP addresses, routes, DNS,
 connectivity and listening ports.
 
-AWS VPC hands-on practical: Pending.
+AWS VPC hands-on practical: Completed.

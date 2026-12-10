@@ -26,5 +26,5 @@ A stateless firewall at the subnet level.
 
 ## Status
 Theory documentation: Completed.
-Linux networking commands: Practised.
-AWS VPC hands-on: Pending.
+Linux networking commands: Completed.
+AWS VPC hands-on: Completed.
