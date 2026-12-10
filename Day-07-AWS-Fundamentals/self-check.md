@@ -1,31 +1,33 @@
-# Day 8 - AWS IAM and OIDC Self Check
+# Day 7 - AWS Fundamentals Self Check
 
 ## Questions and Answers
 
-1. What is IAM?
+1. What is AWS?
+AWS is a cloud computing platform.
+
+2. What is Cloud Computing?
+It provides computing services over the internet.
+
+3. What is an AWS Region?
+A Region is a geographical area containing AWS data centers.
+
+4. What is an Availability Zone?
+It is an isolated location inside an AWS Region.
+
+5. What is EC2?
+EC2 provides virtual servers in AWS.
+
+6. What is S3?
+S3 is an object storage service.
+
+7. What is IAM?
 IAM manages access to AWS resources.
 
-2. What is an IAM Policy?
-A JSON document that defines permissions.
-
-3. What is an IAM Role?
-An identity that provides temporary permissions.
-
-4. What is Least Privilege?
-Giving only the permissions needed for a task.
-
-5. What is OIDC?
-An identity protocol used to verify identities.
-
-6. Why use OIDC with GitHub Actions?
-It provides temporary AWS credentials without storing long-term access keys.
-
-7. What is MFA?
-Multi-Factor Authentication adds an extra layer of security.
+8. What is the AWS Shared Responsibility Model?
+AWS and customers share security responsibilities.
 
 ## Status
 
 - Theory: Completed.
 - Self-check: Completed.
-- IAM hands-on practical: Completed.
-- GitHub Actions with AWS OIDC practical: Completed.
+- AWS hands-on practical: Completed.
