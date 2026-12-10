@@ -31,4 +31,4 @@ ping -c 4 google.com
 Practised Linux commands useful for
 understanding and monitoring a Linux server.
 
-AWS EC2 hands-on: Pending.
+AWS EC2 hands-on: Completed.

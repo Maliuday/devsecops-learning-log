@@ -24,5 +24,5 @@ It monitors AWS resources and their metrics.
 ## Status
 Theory documentation: Completed.
 Linux server commands: Practised.
-AWS EC2 hands-on: Pending.
+AWS EC2 hands-on: Completed.
 
