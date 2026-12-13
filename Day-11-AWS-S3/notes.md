@@ -1,35 +1,50 @@
-# Day 11 - AWS S3
+# Day 11 - Amazon S3 Security Best Practices
 
 ## 1. What is Amazon S3?
-S3 stands for Simple Storage Service.
-It is an object storage service in AWS.
+Amazon Simple Storage Service (S3) is an object storage service used to store and retrieve data.
 
 ## 2. S3 Bucket
-A bucket is a container used to store objects.
+A bucket is a container used to store objects in Amazon S3.
 
 ## 3. S3 Objects
-Objects are files stored inside an S3 bucket.
+Objects are files and their associated data stored inside a bucket.
 
-## 4. Bucket Naming
-S3 bucket names must be globally unique.
+## 4. Block Public Access
+S3 Block Public Access helps prevent public access to buckets and objects.
 
-## 5. Public and Private Access
-Private access restricts unauthorized public access.
-Public access allows anyone to access permitted objects.
+It protects data from accidental public exposure.
 
-## 6. Block Public Access
-It helps prevent accidental public exposure of data.
+## 5. S3 Access Control
+Access to S3 resources can be controlled using:
+- IAM policies
+- Bucket policies
+- Access Point policies
+- Access Control Lists (ACLs), where enabled
+
+## 6. Encryption
+Encryption protects data stored in S3.
+
+S3 supports server-side encryption to protect objects at rest.
 
 ## 7. Versioning
-Versioning keeps multiple versions of an object.
+Versioning keeps multiple versions of an object in a bucket and can help recover from accidental changes or deletion.
 
-## 8. Encryption
-Encryption protects stored data.
+## 8. Logging and Monitoring
+S3 access activity can be monitored using AWS logging and monitoring services.
 
-## 9. Lifecycle Policies
-Lifecycle rules can transition or expire objects
-based on configured conditions.
+## 9. Security Best Practices
+- Keep Block Public Access enabled unless public access is specifically required.
+- Use least-privilege IAM permissions.
+- Review bucket policies regularly.
+- Enable encryption.
+- Enable versioning when recovery is required.
+- Monitor access to sensitive data.
+- Never store credentials or secrets in S3 without appropriate protection.
 
 ## Summary
-I learned S3 buckets, objects, access control,
-versioning, encryption and lifecycle policies.
+I learned the basic security practices for Amazon S3, including Block Public Access, access control, encryption, versioning and monitoring.
+
+## Status
+- Reading and theory: Completed.
+- Notes: Completed.
+- AWS S3 hands-on practical: Completed.
